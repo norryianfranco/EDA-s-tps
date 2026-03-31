@@ -1,0 +1,17 @@
+# Específico a NetBeans #
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Archicos Class #
+*.class
+
+# Otros #
+*.jar
+*.war
+*.ear
+nbproject/project.properties
