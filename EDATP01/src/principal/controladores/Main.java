@@ -25,24 +25,7 @@ public class Main {
         le.insertarAlFinal(3);
         le.insertarAlInicio(12);
         le.insertarAlFinal(6);
-        le.mostrar();
-        System.out.println("============================");
-        System.out.println(le.esVacia());
-        System.out.println(le.cantidad());
-        System.out.println("============================");
-        le.borrarPrimero();
-        le.mostrar();
-        System.out.println("============================");
-        System.out.println(le.pertenece(11));
-        System.out.println(le.pertenece(99));
-        System.out.println("============================");
-        le.borrarConValor(6);
-        le.mostrar();
-        System.out.println("============================");
-        System.out.println(le.valorEnPosicion(1));
-        System.out.println("============================");
-        le.insertarEnPosicion(20, 4);
-        le.mostrar();
+        System.out.println(le.Mayor());
     }
     
 }

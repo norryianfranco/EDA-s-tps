@@ -25,6 +25,13 @@ public class ListaEnlazada implements IListaEnlazada{
         return instancia;
     }
 
+    public Nodo getNodoPrimero() {
+        return nodoPrimero;
+    }
+
+    public void setNodoPrimero(Nodo nodoPrimero) {
+        this.nodoPrimero = nodoPrimero;
+    }
     
     @Override
     public boolean esVacia() {
@@ -177,6 +184,30 @@ public class ListaEnlazada implements IListaEnlazada{
                 } else {
                     nuevo.setNodoSiguiente(aux.getNodoSiguiente());
                     aux.setNodoSiguiente(nuevo);
+                }
+            }
+        }
+    }
+    
+    public int Mayor(){
+        Nodo n = this.nodoPrimero;
+        int mayor = 0;
+        return MayorRecursiva(mayor, n);
+    }
+    
+    private int MayorRecursiva(int mayor, Nodo n){
+        if (n == this.nodoPrimero) {
+            mayor = n.getNumero();
+            return  MayorRecursiva(mayor, n.getNodoSiguiente());
+        } else {
+            if (n == null) {
+                return mayor;
+            } else {
+                if (mayor >= n.getNumero()) {
+                    return MayorRecursiva(mayor, n.getNodoSiguiente());
+                } else {
+                    mayor = n.getNumero();
+                    return  MayorRecursiva(mayor, n.getNodoSiguiente());
                 }
             }
         }
